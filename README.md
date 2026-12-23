@@ -14,3 +14,5 @@ Playwright's WebKit on Windows has no Web Audio, so real Safari sound must be ch
 The microphone, installing and offline use need `localhost` or an `https` address.
 
 Piano: Salamander Grand Piano V3 by Alexander Holm, CC BY 3.0, via `@audio-samples/piano-mp3-velocity8`.
+
+Live app: https://adminisaac.github.io/ear-trainer/ (every push to `main` is tested and deployed)
